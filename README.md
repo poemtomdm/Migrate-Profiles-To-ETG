@@ -123,6 +123,7 @@ The assignment swap covers: Device Configurations · Settings Catalog · Complia
 
 ## Notes & known limitations
 
+- Support only iOS/iPadOS enrollment profiles migration. macOS and Android are coming later.
 - Processes **one token / one profile per run** — loop over it for bulk migrations.
 - Setup Assistant screens with no classic equivalent are set to `-NewFieldDefault`. Review the "Not migrated" summary printed at the end of each run.
 - macOS `adminAccountPassword` is never returned by Graph — set it manually in the portal after migration.
