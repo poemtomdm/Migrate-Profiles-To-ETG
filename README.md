@@ -126,7 +126,6 @@ The assignment swap covers: Device Configurations · Settings Catalog · Complia
 - Support only iOS/iPadOS enrollment profiles migration. macOS and Android are coming later.
 - Processes **one token / one profile per run** — loop over it for bulk migrations.
 - Setup Assistant screens with no classic equivalent are set to `-NewFieldDefault`. Review the "Not migrated" summary printed at the end of each run.
-- macOS `adminAccountPassword` is never returned by Graph — set it manually in the portal after migration.
 - `-SwapIntuneAssignments` **adds** the ETG group; it does not remove the dynamic group. The dynamic group continues to work in parallel until the static group is confirmed correct.
 - Device reassignment is sent in batches of 40 (Graph API limit).
 - A 20-second wait is inserted before setting the enrollment-time device membership target, to allow Entra replication of the newly created group.
