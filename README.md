@@ -1,6 +1,6 @@
 # Migrate_Profiles_To_ETG.ps1
 
-> Automates the full Apple ADE enrollment profile → Intune Settings Catalog migration pipeline, with static ETG group creation and Intune assignment propagation.
+> Automates the full Apple ADE enrollment profile → Apple Enrollment Policies, with static ETG group creation and Intune assignment propagation.
 
 ![PowerShell 7.2+](https://img.shields.io/badge/PowerShell-7.2%2B-blue) ![Microsoft Graph](https://img.shields.io/badge/Microsoft%20Graph-beta-green) ![Intune / Apple ADE](https://img.shields.io/badge/Intune-Apple%20ADE-orange)
 
